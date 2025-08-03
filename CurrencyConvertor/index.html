@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Currency Converter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h2>Currency Converter</h2>
+
+    <div class="amount-box">
+      <label>Enter Amount:</label>
+      <input type="number" id="amount" placeholder="Enter amount" value="1" />
+    </div>
+
+    <div class="dropdowns">
+      <div class="currency-box">
+        <img id="from-flag" src="" alt="From Flag" />
+        <select id="from-currency"></select>
+      </div>
+
+      <button id="swap">⇄</button>
+
+      <div class="currency-box">
+        <img id="to-flag" src="" alt="To Flag" />
+        <select id="to-currency"></select>
+      </div>
+    </div>
+
+    <button id="convert">Convert</button>
+
+    <div class="result" id="result">1 USD = 82.50 INR</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
